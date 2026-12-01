@@ -48,7 +48,8 @@ Für ein zusätzliches Tracking-Konzept wären Umfang, Kontoinhaberschaft, Einwi
 
 - Automatischer Quelltextcheck der 15 indexierbaren Seiten: Metadaten, JSON-LD, gleiche Unterkunftsdaten über mehrere Seiten, FAQ/Breadcrumb-Abgleich, lokale Links/Bilddateien, CSS-Reihenfolge, `noindex` und Sitemap.
 - SVG-Grafiken im Vergleich zum vorherigen Stand unverändert.
-- Darstellung von Startseite, Bewertungsbereich und Events sowie FAQ-Bedienung anhand der vorbereiteten Vorschau geprüft. Nach Wiederherstellung des Arbeitsstands abschließende Liveprüfung erforderlich.
+- Darstellung von Startseite, Bewertungsbereich und Events zunächst in der Vorschau geprüft. Nach Veröffentlichung am 1. Dezember 2026 öffentliche Website kontrolliert: Desktop- und Mobilansicht (390 × 844), mobiles Menü, Events-Breadcrumbs, Sprachwechsel, englische Apartmentseite, aktualisierte Bewertungen, Canonical/JSON-LD und aufklappbare FAQ. Alle geprüften Abläufe funktionieren.
+- GitHub-Pages-Veröffentlichung der Website-Änderungen erfolgreich (Commit 597c1c1a67a898c20d401180837d3c1955178145).
 - Kein abgeschlossener Lighthouse-/Core-Web-Vitals-Nachweis für diese Änderung. Die CSS-Verbesserung allein ist kein Nachweis für bestimmte Ladezeitwerte.
 - Gültiges JSON-LD garantiert keine Rich Results. Insbesondere keine Zusage von Bewertungssternen oder FAQ-Erweiterungen in Google und keine Garantie für Nennungen in KI-Antworten.
 
